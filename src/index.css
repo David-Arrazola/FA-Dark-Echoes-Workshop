@@ -1,0 +1,27 @@
+#appSection {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+section > p {
+  padding-left: 10%;
+  font-size: 50px;
+}
+
+.rosterRow td {
+  border-color: black;
+  border-style: solid;
+  width: 50%;
+  font-size: 25px;
+}
+
+.infoRow td {
+  font-size: 25px;
+}
+
+td button {
+  font-size: 20px;
+  width: 100%;
+}
