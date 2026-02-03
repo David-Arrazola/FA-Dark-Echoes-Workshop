@@ -13,19 +13,19 @@ export default function App() {
       <section>
         <table>
           <tbody>
-            <tr className="infoRow">
-              <td>Episode: {selectedEpisode.id}</td>
+            <tr>
+              <td id="selectedId">Episode {selectedEpisode.id}</td>
             </tr>
             <br />
-            <tr className="infoRow">
-              <td>{selectedEpisode.title}</td>
+            <tr>
+              <td id="selectedTitle">{selectedEpisode.title}</td>
             </tr>
             <br />
-            <tr className="infoRow">
-              <td>{selectedEpisode.description}</td>
+            <tr>
+              <td id="selectedDescription">{selectedEpisode.description}</td>
             </tr>
             <br />
-            <tr className="infoRow">
+            <tr>
               <td>
                 <button>Watch Now</button>
               </td>
@@ -50,7 +50,7 @@ export default function App() {
     return (
       <section>
         <h2>Episodes</h2>
-        <table>
+        <table className="rosterTable">
           <tbody>{episodeList.map(addToRow)}</tbody>
         </table>
       </section>

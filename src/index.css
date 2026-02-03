@@ -1,3 +1,11 @@
+body {
+  background-color: black;
+}
+
+* {
+  color: aliceblue;
+}
+
 #appSection {
   display: grid;
   grid-template-columns: 50% 50%;
@@ -11,17 +19,40 @@ section > p {
 }
 
 .rosterRow td {
-  border-color: black;
+  border-color: aliceblue;
   border-style: solid;
-  width: 50%;
+  width: 60%;
   font-size: 25px;
+  border-radius: 20px;
+  padding: 3%;
 }
 
-.infoRow td {
-  font-size: 25px;
+#selectedId {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: cursive;
+}
+
+#selectedTitle {
+  font-style: italic;
+  font-size: xx-large;
+}
+
+#selectedDescription {
+  font-size: 20px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
 }
 
 td button {
   font-size: 20px;
   width: 100%;
+  color: black;
+}
+
+.rosterTable {
+  display: grid;
+  /* border-spacing works like this: (left is horizontal spacing, right is vertical spacing)  */
+  /* border-spacing: 0 12px; */
 }
